@@ -5,6 +5,8 @@ import Features from './components/Features';
 import Gateway from './components/Gateway';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import Contact from './components/Contact';
+import BookingCalendar from './components/BookingCalendar';
 
 function App() {
   return (
@@ -14,6 +16,8 @@ function App() {
         <Hero />
         <Gateway />
         <Features />
+        <Contact />
+        <BookingCalendar />
       </main>
       <Footer />
       <ScrollToTop />

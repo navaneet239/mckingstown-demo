@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
   }, []);
 
   return (
-    <div className="flex flex-col bg-eggshell">
+    <div id="top" className="flex flex-col bg-eggshell">
       <section className="relative w-full min-h-screen flex flex-col items-center justify-center overflow-hidden bg-obsidian pt-32 md:pt-20">
         {/* Background Image with Parallax & CSS Filters */}
         <div 

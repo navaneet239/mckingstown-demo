@@ -14,6 +14,9 @@ const Footer: React.FC = () => {
               Defining modern masculinity through the heritage of classic grooming. 
               An experience of quiet luxury.
             </p>
+            <a href="#contact" className="inline-block mt-6 font-sans text-xs tracking-widest uppercase text-gray-300 hover:text-white transition-colors">
+              Contact now
+            </a>
           </div>
 
            {/* Contact Info */}

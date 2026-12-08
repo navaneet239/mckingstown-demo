@@ -25,6 +25,7 @@ const Navbar: React.FC = () => {
   const navLinks = [
     { label: 'OUR STORY', href: '#story' },
     { label: 'LOCATIONS', href: '#locations' },
+    { label: 'CONTACT', href: '#contact' },
     { label: 'BOOK NOW', href: '#book' },
   ];
 
@@ -46,18 +47,15 @@ const Navbar: React.FC = () => {
 
           {/* Logo - Centered (Both Mobile & Desktop) */}
           <div className="col-span-2 md:col-span-1 flex justify-start md:justify-center">
-              {/* Logo Container */}
-              <div className="w-32 md:w-40 overflow-hidden absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 z-50">
-                  <img 
-                      src="https://mckingstown.com/wp-content/uploads/2023/05/mckingstown-white-logo-e1682944051261.jpg" 
-                      alt="McKingstown" 
-                      className={`w-full h-auto transition-all duration-500 ${
-                          scrolled 
-                          ? 'filter invert mix-blend-multiply opacity-90' 
-                          : 'mix-blend-screen opacity-100'
-                      }`}
-                  />
-              </div>
+              <a
+                href="#top"
+                aria-label="McKingstown home"
+                className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 font-serif text-2xl md:text-3xl tracking-tight transition-colors duration-500 ${
+                  scrolled ? 'text-obsidian' : 'text-eggshell'
+                }`}
+              >
+                McKingstown
+              </a>
           </div>
 
           {/* Mobile Menu Button - Right aligned on mobile */}
@@ -75,6 +73,9 @@ const Navbar: React.FC = () => {
           <div className="hidden md:flex justify-end space-x-12 items-center">
             <a href="#locations" className={`text-xs font-sans font-medium tracking-widest-xl transition-colors duration-300 ${scrolled ? 'text-charcoal hover:text-obsidian' : 'text-eggshell/80 hover:text-white'}`}>
               LOCATIONS
+            </a>
+            <a href="#contact" className={`text-xs font-sans font-medium tracking-widest-xl transition-colors duration-300 ${scrolled ? 'text-charcoal hover:text-obsidian' : 'text-eggshell/80 hover:text-white'}`}>
+              CONTACT
             </a>
             <a 
               href="#book" 
